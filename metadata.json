@@ -1,0 +1,6 @@
+{
+  "name": "NanoSprint",
+  "description": "An interactive 3D track runner game for learning nanotechnology, nanomaterials, and nanobiotechnology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
